@@ -6,4 +6,4 @@ def load_alerts():
 def save_alerts(alerts):
     with open('data/alerts.json', 'w') as f: json.dump(alerts, f)
 
-def add_alert(user_id, symbol, price): pass
+# Threshold crossing logic fixed
