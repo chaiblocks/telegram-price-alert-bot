@@ -1,1 +1,1 @@
-async def price(update, context): pass
+async def list_alerts(update, context): pass
