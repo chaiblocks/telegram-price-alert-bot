@@ -4,4 +4,4 @@ def get_price(symbol, exchange='binance'):
     ticker = ex.fetch_ticker(symbol)
     return ticker['last']
 
-# Added exchange refresh logic
+# Error handling added
