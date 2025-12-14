@@ -1,2 +1,1 @@
-# telegram-price-alert-bot
-/start, /price, /setalert
+# telegram-price-alert-bot v1.0.0
